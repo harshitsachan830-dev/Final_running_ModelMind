@@ -9,10 +9,10 @@ __pycache__/
 .jupyter_runtime/
 .DS_Store
 Thumbs.db
-.env
-.env.*
+# Environment files tracked for full backup and rapid setup
+!.env
 !.env.example
+!.env.local
 dist/
 build/
 *.egg-info/
-modelmind-source/
